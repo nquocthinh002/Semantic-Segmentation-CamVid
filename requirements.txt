@@ -1,0 +1,10 @@
+torch
+pillow
+matplotlib
+torchvision
+torchsummary
+tqdm
+argparse
+scikit-learn
+tensorboard
+numpy
